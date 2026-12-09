@@ -13,7 +13,7 @@
 <img src="assets/android/header.jpg" alt="پرایزو، دستیار خرید شما در دیجی‌کالا" width="100%">
 
 </div>
-
+https://aflo.ir/XKGAiP7Vwe
 <div dir="rtl">
 
 ## پرایزو چه کار می‌کند؟
@@ -209,7 +209,7 @@
 | 💬 ارتباط مستقیم با پرایزو | [@PrizoAI1](https://t.me/PrizoAI1)، گزارش مشکل، پرسش و پیشنهاد |
 | 📸 اینستاگرام | [@prizoai](https://www.instagram.com/prizoai) |
 | 🧩 افزونهٔ مرورگر | [فروشگاه کروم](https://chromewebstore.google.com/detail/prizo/badnjhkoepmmgmffcoloclogblcbomjb) |
-| 📱 اندروید | [نسخه‌های گیت‌هاب](https://github.com/zanasaed/prizo-extension/releases?q=android-v&expanded=true) · [کافه‌بازار](https://cafebazaar.ir/app/ir.prizo.android) |
+| 📱 اندروید | [نسخه‌های گیت‌هاب](https://github.com/zanasaed/prizo-extension/releases?q=android-v&expanded=true) ·|
 
 ---
 
