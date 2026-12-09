@@ -8,7 +8,7 @@
 
 پرایزو قیمت امروز را با ۳۰ روز گذشته می‌سنجد، کالاهای دلخواهتان را زیر نظر می‌گیرد و وقتی قیمت یا تخفیف به شرط شما رسید خبرتان می‌کند.
 
-[🌐 وب‌سایت](https://prizoai.ir) · [🧩 افزونهٔ مرورگر](https://chromewebstore.google.com/detail/prizo/badnjhkoepmmgmffcoloclogblcbomjb) · [📱 اپلیکیشن اندروید](https://github.com/zanasaed/prizo-extension/releases?q=android-v&expanded=true) · [✈️ آموزش‌ها در تلگرام](https://t.me/PrizoAi) · [📸 اینستاگرام](https://www.instagram.com/prizoai)
+[🌐 وب‌سایت](https://prizoai.ir) · [🧩 افزونهٔ مرورگر](https://chromewebstore.google.com/detail/prizo/badnjhkoepmmgmffcoloclogblcbomjb) · [📱 اپلیکیشن اندروید](https://github.com/zanasaed/prizo-extension/releases) · [✈️ آموزش‌ها در تلگرام](https://t.me/PrizoAi) · [📸 اینستاگرام](https://www.instagram.com/prizoai)
 
 <img src="assets/android/header.jpg" alt="پرایزو، دستیار خرید شما در دیجی‌کالا" width="100%">
 
@@ -147,7 +147,7 @@ https://aflo.ir/XKGAiP7Vwe
 
 پرایزو برای اندروید یک مرورگر مخصوص دیجی‌کالاست. دیجی‌کالا را داخل آن باز می‌کنید و یک دکمهٔ «P» روی صفحه‌ها می‌ماند. هر صفحه کارهای خودش را دارد: صفحهٔ کالا، جست‌وجو، شگفت‌انگیزها یا سبد خرید. خرید و پرداخت همان خرید دیجی‌کالاست.
 
-**[⬇️ دریافت از گیت‌هاب (فایل APK)](https://github.com/zanasaed/prizo-extension/releases?q=android-v&expanded=true)** ·
+**[⬇️ دریافت از گیت‌هاب (فایل APK)](https://github.com/zanasaed/prizo-extension/releases)** ·
 
 <table dir="rtl">
 <tr>
@@ -177,7 +177,7 @@ https://aflo.ir/XKGAiP7Vwe
 
 ### چطور نصب کنم؟
 
-1. به [صفحهٔ نسخه‌های اندروید](https://github.com/zanasaed/prizo-extension/releases?q=android-v&expanded=true) بروید و آخرین نسخه را باز کنید.
+1. به [صفحهٔ نسخه‌های اندروید](https://github.com/zanasaed/prizo-extension/releases) بروید و آخرین نسخه را باز کنید.
 2. فایل **APK** را از بخش «Assets» دانلود کنید.
 3. فایل را باز کنید. اگر اندروید خواست، اجازهٔ نصب از همان برنامه‌ای را بدهید که فایل را با آن باز کرده‌اید (مثلاً مرورگر یا مدیریت فایل).
 4. پرایزو نصب می‌شود و در فهرست برنامه‌ها پیدا می‌شود.
@@ -194,7 +194,7 @@ https://aflo.ir/XKGAiP7Vwe
 
 ## شروع کنید
 
-1. **افزونه یا اپلیکیشن را نصب کنید.** با کامپیوتر از [فروشگاه کروم](https://chromewebstore.google.com/detail/prizo/badnjhkoepmmgmffcoloclogblcbomjb)، با گوشی از [گیت‌هاب](https://github.com/zanasaed/prizo-extension/releases?q=android-v&expanded=true).
+1. **افزونه یا اپلیکیشن را نصب کنید.** با کامپیوتر از [فروشگاه کروم](https://chromewebstore.google.com/detail/prizo/badnjhkoepmmgmffcoloclogblcbomjb)، با گوشی از [گیت‌هاب](https://github.com/zanasaed/prizo-extension/releases).
 2. **سراغ دیجی‌کالا بروید.** یک کالا را باز کنید. کمترین قیمت ۳۰ روز اخیر خودش کنار قیمت می‌آید و لازم نیست تنظیمی انجام دهید.
 3. **کالای موردنظرتان را زیر نظر بگیرید.** اگر قیمت هنوز مناسب نیست، شرطتان را بگذارید و بگذارید پرایزو بپاید.
 4. **پیش از پرداخت، سبد را بررسی کنید.** سبد هوشمند را امتحان کنید.
@@ -209,7 +209,7 @@ https://aflo.ir/XKGAiP7Vwe
 | 💬 ارتباط مستقیم با پرایزو | [@PrizoAI1](https://t.me/PrizoAI1)، گزارش مشکل، پرسش و پیشنهاد |
 | 📸 اینستاگرام | [@prizoai](https://www.instagram.com/prizoai) |
 | 🧩 افزونهٔ مرورگر | [فروشگاه کروم](https://chromewebstore.google.com/detail/prizo/badnjhkoepmmgmffcoloclogblcbomjb) |
-| 📱 اندروید | [نسخه‌های گیت‌هاب](https://github.com/zanasaed/prizo-extension/releases?q=android-v&expanded=true) ·|
+| 📱 اندروید | [نسخه‌های گیت‌هاب](https://github.com/zanasaed/prizo-extension/releases) ·|
 
 ---
 
