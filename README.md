@@ -147,7 +147,7 @@ https://aflo.ir/XKGAiP7Vwe
 
 پرایزو برای اندروید یک مرورگر مخصوص دیجی‌کالاست. دیجی‌کالا را داخل آن باز می‌کنید و یک دکمهٔ «P» روی صفحه‌ها می‌ماند. هر صفحه کارهای خودش را دارد: صفحهٔ کالا، جست‌وجو، شگفت‌انگیزها یا سبد خرید. خرید و پرداخت همان خرید دیجی‌کالاست.
 
-**[⬇️ دریافت از گیت‌هاب (فایل APK)](https://github.com/zanasaed/prizo-extension/releases?q=android-v&expanded=true)** · [نصب از کافه‌بازار](https://cafebazaar.ir/app/ir.prizo.android)
+**[⬇️ دریافت از گیت‌هاب (فایل APK)](https://github.com/zanasaed/prizo-extension/releases?q=android-v&expanded=true)** ·
 
 <table dir="rtl">
 <tr>
